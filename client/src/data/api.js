@@ -1,6 +1,6 @@
 
 const API_URL = (
-  import.meta.env.VITE_API_URL || 'http://localhost:5000/api'
+  import.meta.env.VITE_API_URL || 'https://chris-store-api.onrender.com/api'
 ).replace(/\/+$/, '');
 
 export async function getProducts() {
