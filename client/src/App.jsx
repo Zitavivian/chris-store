@@ -15,8 +15,12 @@ import bannerImage from './assets/images/banners/Elegance in Every Detail.png';
 import { getProducts } from './data/api';
 import { LoginPage, RegisterPage } from './AuthPages';
 
-const API_URL = 'http://localhost:5000/api/products';
-const ORDER_API = 'http://localhost:5000/api/orders';
+const API_BASE_URL = (
+  import.meta.env.VITE_API_URL || 'http://localhost:5000/api'
+).replace(/\/+$/, '');
+
+const API_URL = `${API_BASE_URL}/products`;
+const ORDER_API = `${API_BASE_URL}/orders`;
 
 const nigerianStates = [
   'Abia', 'Adamawa', 'Akwa Ibom', 'Anambra', 'Bauchi',
